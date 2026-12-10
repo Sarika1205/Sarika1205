@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi, I'm Sarika 👋
 
-<!--
-**Sarika1205/Sarika1205** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year Computer Science Engineering student passionate about Backend Engineering, AI Systems, Cloud Computing, and Enterprise Software.
 
-Here are some ideas to get you started:
+## About Me
+- 🎓 B.E. CSE @ Saranathan College of Engineering (CGPA: 8.49)
+- 🤖 Interested in AI, LLMs, Backend Systems & Cloud
+- 🌱 Currently building enterprise-grade backend and AI applications
+- 📍 Hosur, Tamil Nadu, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+**Languages**
+Java • Python • SQL 
+
+**Backend**
+Spring Boot • Flask • REST APIs • JWT • Hibernate
+
+**AI / ML**
+Scikit-learn • LangChain • FastAPI • TF-IDF • K-Means
+
+**Cloud & DevOps**
+Docker • Docker Compose • PostgreSQL • MinIO • Git • GitHub
+
+## Featured Projects
+
+### Smart Cloud Storage Optimizer
+Cloud file deduplication system using chunk-level deduplication, encryption and MinIO object storage.
+
+### EventFlow Enterprise Platform
+Enterprise backend with Spring Boot, Kafka, JWT authentication and PostgreSQL.
+
+### SentinelX
+AI-powered cloud security and threat intelligence platform.
+
+## Certifications
+- AWS Certified AI Practitioner
+- Oracle Applied Database Systems
+- NPTEL Programming in Java (Silver + Elite)
+
+## Connect with Me
+
+🌐 Portfolio: https://sarika1205.github.io/Portfolio_new/
+
+💼 LinkedIn: https://linkedin.com/in/sarika-r-b60b432a3
+
+🐙 GitHub: https://github.com/Sarika1205
+
+✉️ Email: sarikarajendran54@gmail.com
