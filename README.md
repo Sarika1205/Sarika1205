@@ -1,49 +1,71 @@
-# Hi, I'm Sarika 👋
+<h1 align="center">Hi 👋 I'm Sarika</h1>
 
-Final-year Computer Science Engineering student passionate about Backend Engineering, AI Systems, Cloud Computing, and Enterprise Software.
+<p align="center">
+Building AI-powered software, scalable backend systems, and cloud applications.
+</p>
 
-## About Me
-- 🎓 B.E. CSE @ Saranathan College of Engineering (CGPA: 8.49)
-- 🤖 Interested in AI, LLMs, Backend Systems & Cloud
-- 🌱 Currently building enterprise-grade backend and AI applications
-- 📍 Hosur, Tamil Nadu, India
+<p align="center">
+  <a href="https://sarika1205.github.io/Portfolio_new/">
+    🌐 Portfolio
+  </a>
+  •
+  <a href="https://linkedin.com/in/sarika-r-b60b432a3">
+    💼 LinkedIn
+  </a>
+  •
+  <a href="https://github.com/Sarika1205">
+    GitHub
+  </a>
+  •
+  <a href="mailto:sarikarajendran54@gmail.com">
+    ✉️ Email
+  </a>
+  •
+  <a href="https://x.com/SarikaR1205">
+    𝕏
+  </a>
+</p>
 
-## Tech Stack
+---
 
-**Languages**
-Java • Python • SQL 
+### 💡 What I'm Building
 
-**Backend**
-Spring Boot • Flask • REST APIs • JWT • Hibernate
+🚀 Backend applications
 
-**AI / ML**
-Scikit-learn • LangChain • FastAPI • TF-IDF • K-Means
+🤖 AI & LLM systems
 
-**Cloud & DevOps**
-Docker • Docker Compose • PostgreSQL • MinIO • Git • GitHub
+☁️ Cloud-native software
 
-## Featured Projects
+🔒 Secure applications
 
-### Smart Cloud Storage Optimizer
-Cloud file deduplication system using chunk-level deduplication, encryption and MinIO object storage.
+---
 
-### EventFlow Enterprise Platform
-Enterprise backend with Spring Boot, Kafka, JWT authentication and PostgreSQL.
+### ⚡ Currently Exploring
 
-### SentinelX
-AI-powered cloud security and threat intelligence platform.
+- Agentic AI
+- Enterprise Java
+- Distributed Systems
+- Cloud Architecture
+- System Design
 
-## Certifications
-- AWS Certified AI Practitioner
-- Oracle Applied Database Systems
-- NPTEL Programming in Java (Silver + Elite)
+---
 
-## Connect with Me
+### 🛠 Tech
 
-🌐 Portfolio: https://sarika1205.github.io/Portfolio_new/
+<p>
+<img src="https://skillicons.dev/icons?i=java,python,spring,flask,fastapi,docker,postgres,git,github,linux,react,aws,vscode" />
+</p>
 
-💼 LinkedIn: https://linkedin.com/in/sarika-r-b60b432a3
+---
 
-🐙 GitHub: https://github.com/Sarika1205
+### 📈 GitHub
 
-✉️ Email: sarikarajendran54@gmail.com
+<p align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sarika1205&show_icons=true&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sarika1205&layout=compact&hide_border=true"/>
+</p>
+
+---
+
+> *Build something useful. Learn something new. Repeat.*
