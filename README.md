@@ -13,10 +13,6 @@ Building AI-powered software, scalable backend systems, and cloud applications.
     💼 LinkedIn
   </a>
   •
-  <a href="https://github.com/Sarika1205">
-    GitHub
-  </a>
-  •
   <a href="mailto:sarikarajendran54@gmail.com">
     ✉️ Email
   </a>
