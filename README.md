@@ -5,7 +5,7 @@ Building AI-powered software, scalable backend systems, and cloud applications.
 </p>
 
 <p align="center">
-  <a href="https://sarika1205.github.io/Portfolio_new/">
+  <a href="https://https://sarika1205.github.io/">
     🌐 Portfolio
   </a>
   •
