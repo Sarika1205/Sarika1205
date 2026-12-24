@@ -1,18 +1,17 @@
 <h1 align="center">SARIKA R</h1>
  
 <p align="center">
-  Building tech that is useful, secure and live
-</p>
- 
-<p align="center">
   <a href="https://sarika1205.github.io">🌐&nbsp;Portfolio</a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
   <a href="https://linkedin.com/in/sarika-r-b60b432a3">💼&nbsp;LinkedIn</a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
   <a href="mailto:sarikarajendran54@gmail.com">✉️&nbsp;Email</a>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
 </p>
- 
+
+ <p align="center">
+  <i>Have an idea that could help people? Let's build it.</i>
+</p>
+
 <br>
 
 ## Featured projects
@@ -33,9 +32,3 @@
 ## Research
 
 - **Revolutionizing TB Treatment with AI: Herbal and Chemical Synergies** — IJMET, 2025. [Zenodo](https://zenodo.org/records/15650056)
-
-<br>
-
-<p align="center">
-  <i>Have an idea that could help people? Let's build it.</i>
-</p>
