@@ -1,6 +1,8 @@
-# Sarika R
+                                                                                                # Sarika R
 
-**Portfolio:** [Portfolio](https://sarika1205.github.io)      ·      **LinkedIn:** [LinkedIn](https://linkedin.com/in/sarika-r-b60b432a3)      ·      **Email:** [Email](mailto:sarikarajendran54@gmail.com)      ·      **X:** [X](https://x.com/SarikaR1205))
+[Portfolio](https://sarika1205.github.io) · [LinkedIn](https://linkedin.com/in/sarika-r-b60b432a3)  ·  **Email:** [Email](mailto:sarikarajendran54@gmail.com)  ·  **X:** [X](https://x.com/SarikaR1205))
+
+### Building tech that is useful, secure and live
 
 ## Featured projects
 
@@ -18,3 +20,5 @@
 ## Research
 
 - **Revolutionizing TB Treatment with AI: Herbal and Chemical Synergies** — IJMET, 2025. [Zenodo](https://zenodo.org/records/15650056)
+
+- **Have an idea that could help people? Let's build it.**
