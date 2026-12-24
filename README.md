@@ -1,8 +1,20 @@
-# SARIKA R
-
-[Portfolio](https://sarika1205.github.io) · [LinkedIn](https://linkedin.com/in/sarika-r-b60b432a3)  ·  **Email:** [Email](mailto:sarikarajendran54@gmail.com)  ·  **X:** [X](https://x.com/SarikaR1205)
-
-### Building tech that is useful, secure and live
+<h1 align="center">SARIKA R</h1>
+ 
+<p align="center">
+  Building tech that is useful, secure and live
+</p>
+ 
+<p align="center">
+  <a href="https://sarika1205.github.io">🌐&nbsp;Portfolio</a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="https://linkedin.com/in/sarika-r-b60b432a3">💼&nbsp;LinkedIn</a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="mailto:sarikarajendran54@gmail.com">✉️&nbsp;Email</a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="https://x.com/SarikaR1205">𝕏</a>
+</p>
+ 
+<br>
 
 ## Featured projects
 
@@ -17,8 +29,12 @@
 | **AI LifeOS** | Routine-change monitoring for elderly people | FastAPI, React | [Repo](https://github.com/Sarika1205/ai-lifeos) |
 | **Link Analysis API** | Async link checker with an SEO score | FastAPI | [Live](https://link-analysis-fastapi.onrender.com) · [Repo](https://github.com/Sarika1205/link-analysis-fastapi) |
 
+<br>
+
 ## Research
 
 - **Revolutionizing TB Treatment with AI: Herbal and Chemical Synergies** — IJMET, 2025. [Zenodo](https://zenodo.org/records/15650056)
 
-###Have an idea that could help people? Let's build it.
+<br>
+
+### Have an idea that could help people? Let's build it.
