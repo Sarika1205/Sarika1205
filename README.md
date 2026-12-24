@@ -11,7 +11,6 @@
   &nbsp;&nbsp;•&nbsp;&nbsp;
   <a href="mailto:sarikarajendran54@gmail.com">✉️&nbsp;Email</a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="https://x.com/SarikaR1205">𝕏</a>
 </p>
  
 <br>
@@ -37,4 +36,6 @@
 
 <br>
 
-### Have an idea that could help people? Let's build it.
+<p align="center">
+  <i>Have an idea that could help people? Let's build it.</i>
+</p>
